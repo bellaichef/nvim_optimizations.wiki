@@ -11,9 +11,10 @@ You can of course edit them as you like.
 By default, these are the keymaps I configured : 
 
 ##### General :
+* [ctrl]+n : Toggle file explorer
 * [space]h : ':nohlsearch<CR>' -- Disable text highlight after a search
-* [space]dm : ':set mouse=<CR>' -- Disable mouse on terminal
-* [space]em : ':set mouse=a<CR> -- Enable Mouse on terminal (default)
+* [space]dm : ':set mouse=<CR>' -- Disable mouse in NeoVim
+* [space]em : ':set mouse=a<CR> -- Enable Mouse in NeoVim (default)
 
 ##### Telescope : 
 * [space][space] : Lists open buffers in current neovim instance.
